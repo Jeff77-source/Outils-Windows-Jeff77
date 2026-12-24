@@ -1,221 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outils Windows – Jeff77 – V50.0.1.6</title>
 <style>
-:root{
---blue:#0078D4;
---blue-dark:#075a9c;
---gold:#FFD700;
---gold-dark:#b8860b;
---bg:#f0f2f5;
---text:#333;
---muted:#666;
---border:#e3e8ef;
-}
-*{box-sizing:border-box;}
-body{
-margin:0;
-padding:18px;
-background:var(--bg);
-font-family:"Segoe UI",Tahoma,sans-serif;
-line-height:1.6;
-color:var(--text);
-}
-.wrapper{
-width:100%;
-max-width:1200px;
-margin:0 auto;
-background:#fff;
-padding:24px;
-border-radius:14px;
-box-shadow:0 8px 30px rgba(0,0,0,0.08);
-display:flex;
-flex-direction:column;
-align-items:stretch;
-}
-header{
-text-align:center;
-border-bottom:4px solid var(--blue);
-padding-bottom:20px;
-margin-bottom:24px;
-width:100%;
-}
-h1{
-margin:16px 0 10px;
-font-size:clamp(1.7rem,4vw,2.8rem);
-line-height:1.2;
-color:var(--blue);
-text-align:center;
-}
-.logo-link{
-display:inline-block;
-text-decoration:none;
-margin:0 auto 12px;
-}
-.header-logo{
-display:block;
-width:250px;
-max-width:100%;
-height:auto;
-border-radius:8px;
-transition:transform 0.2s;
-}
-.header-logo:hover{transform:scale(1.02);}
-.tagline{
-font-weight:700;
-margin:0 0 16px;
-font-size:1.2rem;
-text-align:center;
-}
-.version{
-margin-top:10px;
-font-weight:700;
-color:#0a5ea8;
-font-size:.92rem;
-line-height:1.8;
-text-align:center;
-}
-.version-date{
-display:block;
-font-size:.88rem;
-color:#444;
-margin-top:4px;
-font-weight:400;
-}
-.highlight-cert{
-background:#f3f8fe;
-border:1px solid #d8e9f8;
-border-left:5px solid var(--blue);
-border-radius:8px;
-padding:18px;
-margin:0 0 24px;
-font-size:.95rem;
-font-weight:500;
-text-align:left;
-width:100%;
-}
-.feature-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
-align-items:stretch;
-gap:20px;
-width:100%;
-margin-top:8px;
-}
-.card{
-min-width:0;
-height:100%;
-border:1px solid var(--border);
-border-top:5px solid var(--blue);
-border-radius:10px;
-padding:20px;
-background:#fff;
-text-align:left;
-display:flex;
-flex-direction:column;
-line-height:1.6;
-box-shadow:0 2px 8px rgba(0,0,0,.035);
-}
-.card h2{
-margin:0 0 14px;
-min-height:2.4em;
-font-size:1.12rem;
-line-height:1.35;
-color:var(--blue-dark);
-padding-bottom:10px;
-border-bottom:1px solid #edf1f5;
-}
-.card .avis{
-font-size:.86rem;
-line-height:1.55;
-background:#f3f8fe;
-padding:11px 12px;
-border-left:3px solid var(--blue);
-border-radius:0 6px 6px 0;
-margin-top:auto;
-}
-.btn{
-display:block;
-width:100%;
-max-width:440px;
-margin:14px auto;
-padding:15px 18px;
-text-align:center;
-border-radius:8px;
-text-decoration:none;
-font-weight:700;
-line-height:1.4;
-transition:transform .2s,box-shadow .2s;
-}
-.btn:hover{
-transform:translateY(-2px);
-box-shadow:0 5px 14px rgba(0,0,0,.12);
-}
-.btn-trial{
-background:#00e982;
-color:#004d2c;
-text-transform:uppercase;
-}
-.btn-gold{
-background:linear-gradient(135deg,#ffd700,#d4af37,#b8860b);
-color:#000;
-padding:18px;
-font-size:1.05rem;
-border-radius:10px;
-font-weight:900;
-}
-.verdict{
-margin-top:24px;
-padding:24px;
-border:2px solid var(--blue);
-border-radius:12px;
-text-align:center;
-background:#f3f8fe;
-width:100%;
-}
-.verdict p{
-margin-bottom:0;
-text-align:justify;
-}
-.stars{
-font-size:2.5rem;
-line-height:1.2;
-color:var(--gold);
-}
-.score{
-font-size:1.9rem;
-font-weight:700;
-color:var(--blue);
-margin-top:4px;
-}
-.footer-site-link{
-margin:20px 0 10px;
-font-size:1.05rem;
-text-align:center;
-}
-.footer-site-link a{
-color:var(--blue);
-text-decoration:none;
-font-weight:700;
-border-bottom:2px solid transparent;
-transition:.2s;
-}
-.footer-site-link a:hover{border-bottom-color:var(--blue);}
-.footer{
-text-align:center;
-margin-top:12px;
-padding-top:18px;
-font-size:.85rem;
-color:#777;
-width:100%;
-border-top:1px solid #eee;
-}
-@media(max-width:700px){
-body{padding:8px;}
-.wrapper{padding:14px;border-radius:10px;}
-.header-logo{width:210px;}
-.highlight-cert{padding:13px;font-size:.9rem;}
-.feature-grid{grid-template-columns:1fr;gap:14px;}
-.card{padding:16px;}
-.card h2{min-height:0;}
-.verdict{padding:16px;}
-.verdict p{text-align:left;}
+*{box-sizing:border-box}
+body{margin:0;padding:18px;background:#f0f2f5;font-family:"Segoe UI",Tahoma,sans-serif;color:#333;line-height:1.6}
+.wrapper{max-width:1150px;margin:auto;padding:25px;background:#fff;border-radius:14px;box-shadow:0 5px 25px rgba(0,0,0,.08)}
+header{text-align:center;border-bottom:4px solid #0078d4;padding-bottom:22px;margin-bottom:25px}
+.logo{width:210px;max-width:100%;height:auto}
+h1{font-size:clamp(1.8rem,4vw,2.7rem);color:#0078d4;margin:12px 0 4px}
+.tagline{font-size:1.15rem;font-weight:bold;margin:5px 0 15px}
+.version{font-size:.95rem;font-weight:bold;color:#075a9c}
+.version-date{display:block;color:#555;font-size:.85rem;font-weight:normal}
+.cert{margin-top:15px;padding:13px;background:#f3f8fe;border:1px solid #d8e9f8;border-left:5px solid #0078d4;border-radius:7px;font-weight:600}
+.section{margin:28px 0}
+.section h2{text-align:center;color:#075a9c;font-size:1.5rem;margin-bottom:18px}
+.nouveautes{padding:20px;background:#fff9e8;border:1px solid #f0dfaa;border-left:5px solid #d6a500;border-radius:9px}
+.nouveautes h2{color:#9a7200;margin-top:0}
+.nouveautes ul{padding-left:22px;margin-bottom:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
+.card{border:1px solid #e1e6ec;border-top:4px solid #0078d4;border-radius:9px;padding:18px;display:flex;flex-direction:column;background:#fff}
+.card h3{color:#075a9c;font-size:1.08rem;margin:0 0 12px;padding-bottom:9px;border-bottom:1px solid #edf0f3}
+.card p{margin:5px 0}
+.card ul{padding-left:20px;margin:5px 0}
+.card .note{margin-top:auto;padding:10px;background:#f3f8fe;border-left:3px solid #0078d4;border-radius:4px;font-size:.88rem}
+.gold{border-top-color:#c49a00}
+.gold h3{color:#987500}
+.btn{display:block;max-width:430px;margin:15px auto;padding:15px 20px;text-align:center;text-decoration:none;font-weight:bold;border-radius:8px;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px #0002}
+.btn-trial{background:#00e982;color:#004d2c}
+.btn-gold{background:linear-gradient(135deg,#ffd700,#d4af37,#b8860b);color:#171000;font-size:1.05rem}
+.info{text-align:center;color:#666;font-size:.85rem}
+.verdict{margin-top:28px;padding:20px;background:#f3f8fe;border:2px solid #0078d4;border-radius:10px;text-align:center}
+.stars{font-size:2rem;color:#d6a500}
+.score{font-size:1.5rem;font-weight:bold;color:#075a9c}
+.footer{text-align:center;margin-top:25px;padding-top:18px;border-top:1px solid #eee;font-size:.85rem;color:#777}
+.footer a{color:#0078d4;text-decoration:none;font-weight:bold}
+@media(max-width:650px){
+body{padding:7px}
+.wrapper{padding:14px}
+.card{padding:15px}
+.nouveautes{padding:14px}
 }
 </style>
+</head>
+<body>
+<div class="wrapper">
+<header>
+<a href="https://www.jeff77.fr/" target="_blank">
+<img class="logo" src="https://static.wixstatic.com/media/096619_d2954daca1524f0087adab8eecda415d~mv2.png/v1/fill/w_580,h_580,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%2026H2.png" alt="Outils Windows Jeff77">
+</a>
+<h1>Outils Windows</h1>
+<p class="tagline">Le Couteau Suisse Informatique</p>
+<div class="version">
+Version Gold : V50.0.1.6
+<span class="version-date">Dernière mise à jour : 21 Décembre 2026</span>
+Version d'essai : V50.0.1.6 – 30 jours
+</div>
+<div class="cert">100% Portable • Certificat officiel Jeff77 • RSA 2048-bit • Valide 10 ans</div>
+</header>
+
+<section class="section nouveautes">
+<h2>🚀 Nouveautés V50.0.1.6 – 21 Décembre 2026</h2>
+<ul>
+<li><b>Améliorations de la gestion de Windows Defender :</b> contrôle de l'historique de protection amélioré, avec une meilleure vérification des fichiers résiduels après la suppression de l'historique, notamment des fichiers vides ou contenant uniquement un marqueur Unicode.</li>
+</ul>
+</section>
+
+<section class="section">
+<h2>🧰 Les principales fonctionnalités</h2>
+<div class="grid">
+<div class="card">
+<h3>🛡️ Sécurité et Antivirus</h3>
+<ul>
+<li>Gestion de Microsoft Windows Defender.</li>
+<li>Analyses rapides, complètes et personnalisées.</li>
+<li>Consultation des comptes rendus d'analyse.</li>
+<li>Gestion de l'historique de protection.</li>
+<li>Suppression de l'historique Windows Defender.</li>
+<li>Analyse périodique et Scan Hors Ligne.</li>
+<li>Microsoft Malicious Software Removal Tool (MRT).</li>
+<li>Gestion de Secure Boot et de la sécurité Windows.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>💻 Matériel installé</h3>
+<ul>
+<li>Informations détaillées sur le processeur.</li>
+<li>Description et diagnostic de la mémoire RAM.</li>
+<li>Informations sur les disques durs et supports amovibles.</li>
+<li>Informations sur les cartes vidéo et résolutions.</li>
+<li>Diagnostics matériels et électriques.</li>
+<li>Informations sur la batterie.</li>
+</ul>
+</div>
+
+<div class="card gold">
+<h3>🔧 Gestion des pilotes – Gold</h3>
+<ul>
+<li>Recherche des mises à jour des pilotes via Windows Update.</li>
+<li>Visualisation des pilotes installés via Windows Update.</li>
+<li>Nettoyage des pilotes obsolètes.</li>
+</ul>
+</div>
+
+<div class="card gold">
+<h3>💿 ISO Windows – Gold</h3>
+<ul>
+<li>Identification des versions et éditions de Windows.</li>
+<li>Affichage des informations détaillées des ISO.</li>
+<li>Calcul des empreintes SHA-256.</li>
+<li>Vérification de l'intégrité des fichiers ISO.</li>
+<li>Comparaison avec les empreintes de référence disponibles.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📡 Réseau et Wi-Fi</h3>
+<ul>
+<li>Affichage et exportation des mots de passe Wi-Fi.</li>
+<li>Sauvegarde et importation des profils réseau.</li>
+<li>Suppression des réseaux obsolètes.</li>
+<li>Scans réseau rapides et approfondis.</li>
+<li>Réparation et diagnostic réseau.</li>
+<li>Informations sur les adresses IP.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🧹 Maintenance et optimisation</h3>
+<ul>
+<li>Nettoyage et entretien de Windows.</li>
+<li>Optimisation du système.</li>
+<li>Réparation de Windows avec SFC et DISM.</li>
+<li>Gestion des mises à jour Windows.</li>
+<li>Gestion de PowerShell.</li>
+<li>Informations et journaux système.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🖱️ Menu contextuel avancé</h3>
+<ul>
+<li>Options et modes d'alimentation.</li>
+<li>Gestion du presse-papiers.</li>
+<li>Activation et coupure du Wi-Fi.</li>
+<li>Captures d'écran et vidéos.</li>
+<li>Mode Dieu (God Mode).</li>
+<li>Gestion des icônes du bureau.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🌐 Navigateurs Internet</h3>
+<ul>
+<li>Gestion des navigateurs Internet.</li>
+<li>Intégration d'uBlock Origin pour Firefox.</li>
+<li>Intégration d'uBlock Origin Lite pour les navigateurs Chromium.</li>
+<li>Limitation des publicités intrusives et des traqueurs.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>⚙️ Gestion et personnalisation Windows</h3>
+<ul>
+<li>Personnalisation de l'interface Windows.</li>
+<li>Gestion des versions Windows.</li>
+<li>Outils de diagnostic et de réparation.</li>
+<li>Gestion des paramètres et fonctionnalités système.</li>
+<li>Migration et évolution des éditions Windows.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>🔐 Développement et sécurité</h2>
+<div class="cert">
+Les Outils Windows de Jeff77 sont développés avec une attention particulière portée à la fiabilité et à la sécurité.
+<br><br>
+• Logiciel 100% portable.<br>
+• Certificat officiel Jeff77 – RSA 2048-bit – Validité 10 ans.<br>
+• Analyses et vérifications via <a href="https://opentip.kaspersky.com/" target="_blank">Kaspersky OpenTip</a>.
+</div>
+</section>
+
+<section class="section">
+<h2>⬇ Télécharger Outils Windows</h2>
+<a class="btn btn-trial" href="https://www.jeff77.fr/telecharger-essai-outils" target="_blank">
+⬇ TÉLÉCHARGER LA VERSION D'ESSAI V50.0.1.6
+</a>
+<p class="info">Version d'essai bridée – valable 30 jours. Certaines fonctionnalités sont réservées à l'édition Gold.</p>
+<a class="btn btn-gold" href="https://www.jeff77.fr/soutenir" target="_blank">
+🏆 DEVENIR MEMBRE GOLD
+</a>
+<p class="info">Profitez de l'ensemble des fonctionnalités et des outils sans restriction.<br>Chaque version Gold est valable 90 jours. Les nouvelles versions sont accessibles aux membres Gold.</p>
+</section>
+
+<div class="verdict">
+<div class="stars">★★★★★</div>
+<div class="score">Outils Windows – V50.0.1.6</div>
+<p>Entretenir, diagnostiquer, réparer, sécuriser, optimiser et personnaliser Windows : retrouvez de nombreux outils réunis dans un seul logiciel. Une solution portable et régulièrement mise à jour pour simplifier la gestion et la maintenance de votre ordinateur.</p>
+</div>
+
+<div class="footer">
+<a href="https://www.jeff77.fr/" target="_blank">🌐 www.jeff77.fr</a>
+<br><br>
+© 2026 Jeff77 Tech – Outils Windows – Le Couteau Suisse Informatique
+</div>
+</div>
+</body>
+</html>
